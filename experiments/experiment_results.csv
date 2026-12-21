@@ -1,0 +1,8 @@
+﻿Metrik,SQLite (ms),Blockchain (ms)
+Ortalama okuma süresi,0.0373,28.0393
+Minimum okuma süresi,0.0118,11.5542
+Maksimum okuma süresi,1.216,155.903
+Ortalama yazma süresi,13.81,185.2428
+Minimum yazma süresi,0.251,158.4257
+Maksimum yazma süresi,30.6394,308.3034
+Denetim sorgulama süresi,5.0185,12760.8659
